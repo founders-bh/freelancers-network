@@ -1,3 +1,8 @@
+<!--
+  Freelancers Network
+  Copyright (C) 2026 Freelance Founders for Business Systems
+  AGPL-3.0-only
+-->
 <template>
   <section class="py-24 bg-gradient-to-r from-primary to-secondary relative overflow-hidden">
     <div class="absolute inset-0 bg-black/10"></div>

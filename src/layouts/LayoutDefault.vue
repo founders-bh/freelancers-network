@@ -1,3 +1,8 @@
+<!--
+  Freelancers Network
+  Copyright (C) 2026 Freelance Founders for Business Systems
+  AGPL-3.0-only
+-->
 <script setup lang="ts">
 import { ref, onMounted } from "vue";
 
@@ -42,8 +47,8 @@ onMounted(() => {
           >
             <li><a href="/browse">Browse Creators</a></li>
             <li><a href="/how-it-works">How It Works</a></li>
-            <li><a href="/about">About</a></li>
-            <li><a href="/blog">Blog</a></li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/source-code">Source Code</a></li>
           </ul>
         </div>
         <a href="/" class="btn btn-ghost normal-case text-xl font-bold">
@@ -56,8 +61,8 @@ onMounted(() => {
         <ul class="menu menu-horizontal px-1 gap-2 font-medium">
           <li><a href="/browse" class="hover:text-primary transition-colors">Browse Creators</a></li>
           <li><a href="/how-it-works" class="hover:text-primary transition-colors">How It Works</a></li>
-          <li><a href="/about" class="hover:text-primary transition-colors">About</a></li>
-          <li><a href="/blog" class="hover:text-primary transition-colors">Blog</a></li>
+          <li><a href="/dashboard" class="hover:text-primary transition-colors">Dashboard</a></li>
+          <li><a href="/source-code" class="hover:text-primary transition-colors">Source Code</a></li>
         </ul>
       </div>
 
@@ -182,7 +187,7 @@ onMounted(() => {
             <li><a href="/privacy" class="link link-hover hover:text-primary transition-colors">Privacy Policy</a></li>
             <li>
               <a
-                href="https://github.com/founders-bh/freelancers-network"
+                href="/source-code"
                 class="link link-hover hover:text-primary transition-colors flex items-center gap-1"
               >
                 Source Code (AGPL-3.0)

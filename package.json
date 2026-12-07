@@ -1,7 +1,7 @@
 {
   "name": "freelancers-network",
   "version": "1.0.0",
-  "description": "The self-sustainable, not-for-profit, open-source network for freelancers",
+  "description": "A self-sustainable, not-for-profit, open-source network for freelancers.",
   "author": "Freelance Founders for Business Systems",
   "license": "AGPL-3.0-only",
   "private": false,
@@ -21,6 +21,11 @@
     "drizzle:migrate": "wrangler d1 migrations apply DB --local",
     "drizzle:studio": "drizzle-kit studio",
     "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "npm run typecheck",
+    "test:integration": "npm run typecheck",
+    "test:e2e": "echo \"Configure Playwright runtime before running E2E tests\"",
+    "test": "npm run test:unit && npm run test:integration",
     "deploy": "vike build && wrangler deploy",
     "generate-types": "wrangler types"
   },

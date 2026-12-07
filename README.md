@@ -1,7 +1,9 @@
-# Freelancers Network 🌐
+# README
 
 <div align="center" style="margin-bottom: 2rem; margin-top: 2rem; font-size: 1.2rem;">
-    <p>The world’s first sustainable freelance ecosystem with a "Sales-as-a-Service" core model.</p>
+    <br />
+    <h1>Freelancers Network 🌐</h1>
+    <p>The world’s first self-sustainable freelance ecosystem with a "Sales-as-a-Service" core model.</p>
     <a href="https://freelancers.network">Go to the Website</a>
     <br />
     <br />
@@ -10,7 +12,7 @@
 
 ## 🚀 The Vision
 
-**Freelancers Network** is a self-sustainable, not-for-profit, open-source platform. It is provided by Founders enterprise from the Kingdom of Bahrain.
+**Freelancers Network** is a self-sustainable, not-for-profit, open-source network for freelancers. It is provided by Founders enterprise from the Kingdom of Bahrain.
 
 Most freelance platforms fail because creators are often brilliant at their craft but struggle with sales. We bridge this gap by introducing the **Seller** role—professional salespersons who hunt for global clients and bring them to verified local creators.
 
@@ -109,8 +111,13 @@ The platform is operated by **Freelance Founders for Business Systems** in the K
 2. **Moderator** confirms the deposit and marks the project as "Active."
 3. **Creator** delivers the work.
 4. Once the Client approves, **Moderator** manually transfers the split:
-    - **80%** to the Creator.
-    - **20%** to the Seller.
+    - **100% project payment** to the Creator (platform takes 0% commission).
+    - Seller commission is negotiated and settled directly between Creator and Seller (tracked by platform metadata only).
+
+### AGPL Network Use Compliance
+
+- Source code access page: `/source-code`
+- Public repository: `https://github.com/founders-bh/freelancers-network`
 
 
 ---
@@ -122,7 +129,7 @@ We love contributors! As an AGPL-3.0 project, any improvements you make must be 
 1. Check the [Issues](https://github.com/founders-bh/freelancers-network/issues) tab for "Good First Issue" tags.
 2. Join our **Telegram Group** to discuss features with the core team.
 
-* **Inquiries:** hello@founders.bh
+* **Inquiries:** help@founders.bh
 * **Website:** [freelancers.network](https://freelancers.network)
 
 

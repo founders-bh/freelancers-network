@@ -1,32 +1,24 @@
-import { Session } from "@auth/core/types";
-import type { dbD1 } from "./database/drizzle/db";
+/* eslint-disable @typescript-eslint/no-empty-object-type */
+/*
+ * Freelancers Network
+ * Copyright (C) 2026 Freelance Founders for Business Systems
+ * AGPL-3.0-only
+ */
 
-declare module "telefunc" {
-  namespace Telefunc {
-    interface Context {
-      db: ReturnType<typeof dbD1>;
-    }
-  }
-}
+import type { AppBindings } from "#app/server/types";
 
 declare global {
+  interface Env extends AppBindings {}
+
   namespace Vike {
     interface PageContext {
-      session?: Session | null;
+      user?: {
+        id: string;
+        email: string;
+        userType: string;
+      } | null;
     }
-  }
-}
 
-declare global {
-  namespace Vike {
-    interface PageContextServer {
-      db: ReturnType<typeof dbD1>;
-    }
-  }
-}
-
-declare global {
-  namespace Vike {
     interface PageContextServer {
       env: Env;
     }

@@ -1,3 +1,8 @@
+<!--
+  Freelancers Network
+  Copyright (C) 2026 Freelance Founders for Business Systems
+  AGPL-3.0-only
+-->
 <!-- https://vike.dev/Head -->
 
 <template>

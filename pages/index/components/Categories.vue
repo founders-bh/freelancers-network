@@ -1,3 +1,8 @@
+<!--
+  Freelancers Network
+  Copyright (C) 2026 Freelance Founders for Business Systems
+  AGPL-3.0-only
+-->
 <template>
   <section class="py-24 bg-base-200">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
